@@ -1,0 +1,62 @@
+REPORT 1 – PROJECT PROPOSAL REPORT
+
+
+Project Title
+Heart Health Prediction and Management System
+Submitted by: PahulPreet Singh Reen
+Roll Number: 102203007
+Course: Software Engineering (UCS503)
+Institute: Thapar Institute of Engineering & Technology
+
+1. Problem Statement
+Heart diseases are a major health concern, and identifying potential risk factors at an early stage can help individuals make informed health decisions. However, interpreting health-related data and identifying possible risks can be difficult without an accessible digital system.
+This project aims to develop a software application that uses machine learning to provide preliminary heart disease risk predictions based on user-provided health parameters.
+2. Proposed Solution
+The proposed Heart Health Prediction and Management System will be developed as a web-based application. It will integrate a machine learning model with a user-friendly interface to allow users to enter relevant health information and receive a preliminary prediction.
+The system is planned to include:
+* User registration and login.
+* Health parameter input.
+* Machine learning-based prediction.
+* Prediction history and result management.
+* A dashboard for viewing previous results.
+
+
+3. Project Objectives
+* Develop a functional heart health prediction application.
+* Integrate the existing machine learning model into a software system.
+* Provide a simple and accessible user interface.
+* Store and manage user details and prediction records.
+* Apply software engineering principles throughout development.
+* Test the system for functionality, reliability and usability.
+
+4. Existing Work
+The initial project includes a machine learning notebook based on a heart disease dataset containing 303 records and 14 attributes. It covers data preprocessing, exploratory data analysis, feature selection and the implementation of multiple classification algorithms.
+This existing work will serve as the foundation for developing the complete application.
+
+5. Proposed Technology Stack
+* Frontend: HTML, CSS, JavaScript
+* Backend: Python with Flask
+* Machine Learning: Scikit-learn, Pandas, NumPy
+* Database: SQLite
+* Development Tools: Jupyter Notebook, VS Code, Git and GitHub
+The final technology choices may be adjusted during implementation.
+
+6. Development Approach
+The project will follow an iterative development approach, with work divided into the following stages:
+1. Analysis of existing machine learning work.
+2. Requirement gathering and system design.
+3. Development of frontend and backend.
+4. Integration of the machine learning model.
+5. Database integration and prediction history.
+6. Testing, debugging and deployment.
+7. Feasibility
+The project is technically feasible because the initial machine learning implementation is already available. The proposed technologies are accessible and suitable for developing a lightweight web application. The project can be completed within the academic semester through planned development and testing.
+8. Expected Outcomes
+The expected outcome is a working web-based application that connects machine learning with practical software functionality. Users will be able to enter health parameters, obtain preliminary predictions and manage their prediction records.
+The project will also demonstrate the application of software engineering concepts such as requirement analysis, system design, implementation, testing and version control.
+9. Limitations and Ethical Considerations
+The prediction system will be based on the available dataset and its limitations. Its output will be intended only for educational and preliminary risk-assessment purposes. It will not replace professional medical advice or provide a clinical diagnosis.
+User information and health-related data should be handled responsibly, with appropriate privacy and security measures.
+10. Conclusion
+The proposed Heart Health Prediction and Management System aims to transform an existing machine learning notebook into a complete software application. By integrating prediction capabilities with user management, data storage and a simple interface, the project will demonstrate how machine learning can be incorporated into a practical software engineering solution.
+
