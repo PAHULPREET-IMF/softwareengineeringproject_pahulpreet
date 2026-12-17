@@ -19,8 +19,8 @@ Project Objectives
 - Enable users to view and manage prediction records.
 - Apply software engineering practices throughout the development lifecycle.
 - Ensure functionality, usability, reliability and maintainability.
+- WORKFLOW LATEX LINK:- https://www.overleaf.com/project/6b2386dd90926d1e63c1937e/share#872a52044c31a6f4a7bebe02f1e4bdc0b381627d2ced1327
 
-## Existing Machine Learning Implementation
 
 The initial implementation uses a heart disease dataset containing 303 records and 14 columns, including the target variable.
 
@@ -69,7 +69,7 @@ Technology Stack
 | Development Tools | Jupyter Notebook, VS Code |
 | Version Control | Git and GitHub |
 
-## Project Structure
+ Project Structure:-
 
 The repository will follow a modular structure as development progresses.
 
@@ -154,3 +154,4 @@ Roll Number: 102203007
 Course: Software Engineering (UCS503)
 
 Institute: Thapar Institute of Engineering & Technology
+
